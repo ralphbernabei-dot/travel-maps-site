@@ -55,7 +55,7 @@ input[type=search]{width:100%;padding:7px 9px;margin-top:8px;border:1px solid #c
 .chead .arrow{display:inline-block;width:1em}
 .chead small{display:block;font-weight:400;color:#555}
 .note select,.note button{padding:3px 6px;font-size:13px}
-.flag{height:4.5px;width:auto;vertical-align:1px;margin-right:2px;border:1px solid #0003;border-radius:1px;background:#eee}   /* height in px; width follows */
+img.flag,.row img.flag{height:20px !important;width:auto !important;max-width:none;aspect-ratio:auto;object-fit:contain;flex:none;vertical-align:-4px;margin:0 6px 0 0;border:1px solid #0003;border-radius:2px;background:#eee}   /* height in px; width follows. (.row img{72x54} used to override this) */
 .bar{height:6px;background:#e8590c;border-radius:3px;margin-top:5px}
 .bar.u{background:#999}
 .sub{padding:4px 14px 8px 34px;font-size:13px}
@@ -222,7 +222,7 @@ function Stats({trips,onPick}){
 // The API needs a key (https://console.cloud.google.com/google/maps-apis -> enable "Maps JavaScript API").
 // Provide it once: it is read from ?key=... in the page address, or typed into the box below
 // (then remembered in this browser).
-const APP_VERSION=8;   // Claude: bump this by 1 every time a new version of index.html is produced
+const APP_VERSION=11;   // Claude: bump this by 1 every time a new version of index.html is produced
 const GOOGLE_MAPS_KEY='AIzaSyAJ7Cl38prkz4-cQcU4HlZ-Ha0IqpG7rLk';   // built-in key; ?key=... in the address or a saved key overrides it
 const getKey=()=>{ try{ return new URLSearchParams(location.search).get('key')||localStorage.getItem('gmapsKey')||GOOGLE_MAPS_KEY; }catch{ return GOOGLE_MAPS_KEY; } };
 let gmapsPromise=null;
@@ -444,7 +444,7 @@ function RandomView({trips,onGo,auto,onlyGps,debug}){
     <div className="lcol">
       <div className="top">
         <div className="info">
-          <b>{clean(trip.title)} <span style={{opacity:.5}}>›</span> {album.title}</b>
+          <b>{clean(trip.title)} <span style={{opacity:.5}}>›</span> {album.title}</b>{photoCountry(photo)&&<span style={{marginLeft:8}} title={photoCountry(photo)}><Flag name={photoCountry(photo)}/></span>}
           {photo.description&&<div>{photo.description}</div>}
           {photo.notes&&photo.notes.photo&&<div>{photo.notes.photo}</div>}
           {photo.notes&&photo.notes.album&&<div style={{opacity:.7}}>Album: {photo.notes.album}</div>}

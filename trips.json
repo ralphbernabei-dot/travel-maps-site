@@ -1,5 +1,5 @@
 {
-  "dataLastUpdated": "2026-11-07T13:32:22.069Z",
+  "dataLastUpdated": "2026-11-16T13:59:14.456Z",
   "tripsUrl": "https://sites.google.com/view/myworldtravels/our-trips",
   "trips": [
     {
@@ -4420,7 +4420,7 @@
         {
           "title": "Photo Album",
           "dates": null,
-          "url": "https://accounts.google.com/v3/signin/identifier?continue=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&followup=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&osid=1&passive=1209600&service=lh2&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1592390204:1794058285207307",
+          "url": "https://accounts.google.com/v3/signin/identifier?continue=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&followup=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&osid=1&passive=1209600&service=lh2&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S671605485:1794837413996069",
           "coverImage": null,
           "shortUrl": "https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z",
           "notes": "",
@@ -36335,46 +36335,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczNJoW9E2FrKcfccgeSvS8AziLjvbHhL6SHxUaqMwtrGg-u0Trc4H1WDAf6byE_x9QKTL5VW4qgPT17_VONLN56JSsXs5UROXXw_UJFl9XJ4MvAUmRJs=w2592-h1944",
-              "width": 2592,
-              "height": 1944,
-              "takenAt": "2019-08-09T21:35:28",
-              "latitude": 24.408553,
-              "longitude": 54.47503,
-              "fileSize": 362297,
-              "altitude": 25,
-              "country": "United Arab Emirates",
-              "countryCode": "AE",
-              "continent": "Asia",
-              "location": {
-                "v2": true,
-                "displayName": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-                "place": "Sheikh Zayed Grand Mosque",
-                "placeType": "amenity: parking",
-                "road": "Wahat Al Karama Street",
-                "neighbourhood": "Grand Mosque",
-                "city": "Abu Dhabi",
-                "county": "Abu Dhabi",
-                "region": "Abu Dhabi Emirate",
-                "postcode": null,
-                "country": "United Arab Emirates",
-                "countryCode": "AE"
-              },
-              "camera": "motorola moto g(6) play",
-              "lens": null,
-              "settings": {
-                "fNumber": 2,
-                "exposureTime": "1/17",
-                "iso": 1600,
-                "focalLength": 2.4
-              },
-              "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczOySMPdumrd7uzmu4kz5WS-SOxfcCXGyqT65f36RgD3ewB-uXLShpmifKocjPvikwk3OR2yD8ZARfS0LjStJ01ZfFOLlK0Se_rdQtAwBzTINAItSJeB=w4160-h3120",
               "width": 4160,
               "height": 3120,
@@ -36407,6 +36367,46 @@
                 "exposureTime": "1/14",
                 "iso": 800,
                 "focalLength": 3.5
+              },
+              "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNJoW9E2FrKcfccgeSvS8AziLjvbHhL6SHxUaqMwtrGg-u0Trc4H1WDAf6byE_x9QKTL5VW4qgPT17_VONLN56JSsXs5UROXXw_UJFl9XJ4MvAUmRJs=w2592-h1944",
+              "width": 2592,
+              "height": 1944,
+              "takenAt": "2019-08-09T21:35:28",
+              "latitude": 24.408553,
+              "longitude": 54.47503,
+              "fileSize": 362297,
+              "altitude": 25,
+              "country": "United Arab Emirates",
+              "countryCode": "AE",
+              "continent": "Asia",
+              "location": {
+                "v2": true,
+                "displayName": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+                "place": "Sheikh Zayed Grand Mosque",
+                "placeType": "amenity: parking",
+                "road": "Wahat Al Karama Street",
+                "neighbourhood": "Grand Mosque",
+                "city": "Abu Dhabi",
+                "county": "Abu Dhabi",
+                "region": "Abu Dhabi Emirate",
+                "postcode": null,
+                "country": "United Arab Emirates",
+                "countryCode": "AE"
+              },
+              "camera": "motorola moto g(6) play",
+              "lens": null,
+              "settings": {
+                "fNumber": 2,
+                "exposureTime": "1/17",
+                "iso": 1600,
+                "focalLength": 2.4
               },
               "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
               "notes": {
@@ -105266,46 +105266,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczMoojucc35AQLaW1IBu6QAkrBvVf7NBHjMoHYwTqJz27xBMfDDJ9uT5GbpkvrbYAx5ICDYo05xysYQvdwcOw5jkdKX3kWZL5p_QrCWnXax_ka12GiND=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2024-01-22T08:20:04",
-              "latitude": -43.610192,
-              "longitude": 172.720042,
-              "fileSize": 2694103,
-              "altitude": 17.9,
-              "country": "New Zealand",
-              "countryCode": "NZ",
-              "continent": "Oceania",
-              "location": {
-                "v2": true,
-                "displayName": "Cruise Ship Berth, Z Wharf, Lyttelton Port, Lyttelton, Banks Peninsula Community, Christchurch City, Canterbury, 8082, New Zealand",
-                "place": "Cruise Ship Berth",
-                "placeType": "man made: pier",
-                "road": "Z Wharf",
-                "neighbourhood": null,
-                "city": "Banks Peninsula Community",
-                "county": "Christchurch City",
-                "region": "Canterbury",
-                "postcode": "8082",
-                "country": "New Zealand",
-                "countryCode": "NZ"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/731",
-                "iso": 51,
-                "focalLength": 4.4
-              },
-              "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNfb4b11U0H8bwAwXQ2zsxcnKAB8hb0yXX5bEiv7d0fWChvfiaNWjpp6pQf_OlVsNLmMcjVcflOdL-fwNgedBWRDTauDLDT8lvh3PSQ4J9h1yvLAr7x=w3024-h4032",
               "width": 3024,
               "height": 4032,
@@ -105337,6 +105297,46 @@
                 "fNumber": 1.7,
                 "exposureTime": "1/312",
                 "iso": 60,
+                "focalLength": 4.4
+              },
+              "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMoojucc35AQLaW1IBu6QAkrBvVf7NBHjMoHYwTqJz27xBMfDDJ9uT5GbpkvrbYAx5ICDYo05xysYQvdwcOw5jkdKX3kWZL5p_QrCWnXax_ka12GiND=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2024-01-22T08:20:04",
+              "latitude": -43.610192,
+              "longitude": 172.720042,
+              "fileSize": 2694103,
+              "altitude": 17.9,
+              "country": "New Zealand",
+              "countryCode": "NZ",
+              "continent": "Oceania",
+              "location": {
+                "v2": true,
+                "displayName": "Cruise Ship Berth, Z Wharf, Lyttelton Port, Lyttelton, Banks Peninsula Community, Christchurch City, Canterbury, 8082, New Zealand",
+                "place": "Cruise Ship Berth",
+                "placeType": "man made: pier",
+                "road": "Z Wharf",
+                "neighbourhood": null,
+                "city": "Banks Peninsula Community",
+                "county": "Christchurch City",
+                "region": "Canterbury",
+                "postcode": "8082",
+                "country": "New Zealand",
+                "countryCode": "NZ"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/731",
+                "iso": 51,
                 "focalLength": 4.4
               },
               "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
@@ -183086,46 +183086,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczNKFW-yj5iwQW1QG0vzci7gb4rJDATn6gV7YMQPIMrKWLZufhuNTtl-ClbuCkXHXI68OYBBR9flfuDheu0dn8cliOoc9DALMrhkZDoMZ0NIRlIoyMea=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2024-04-27T08:26:06",
-              "latitude": -17.842528,
-              "longitude": 25.269714,
-              "fileSize": 10292331,
-              "altitude": 992,
-              "country": "Zimbabwe",
-              "countryCode": "ZW",
-              "continent": "Africa",
-              "location": {
-                "v2": true,
-                "displayName": "Victoria Falls, Victoria Falls Municipality, Hwange, Matabeleland North Province, Zimbabwe",
-                "place": null,
-                "placeType": "highway: primary",
-                "road": null,
-                "neighbourhood": null,
-                "city": "Victoria Falls Municipality",
-                "county": "Hwange",
-                "region": "Matabeleland North Province",
-                "postcode": null,
-                "country": "Zimbabwe",
-                "countryCode": "ZW"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/532",
-                "iso": 51,
-                "focalLength": 4.4
-              },
-              "description": "Victoria Falls Municipality, Hwange, Matabeleland North Province, Zimbabwe.",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczOhQXu7yd4sRojIAVx8ok_MPDx-wCknfTsBq2a2Vq1dXLdK7MhHpfKPe3Fx541i29HZfAXjPKMKuPOmKNxJR7H_ZCIw0VC0_ZPCTbcv7DasIQno25k0=w3024-h4032",
               "width": 3024,
               "height": 4032,
@@ -183197,6 +183157,46 @@
                 "fNumber": 1.7,
                 "exposureTime": "1/1017",
                 "iso": 48,
+                "focalLength": 4.4
+              },
+              "description": "Victoria Falls Municipality, Hwange, Matabeleland North Province, Zimbabwe.",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNKFW-yj5iwQW1QG0vzci7gb4rJDATn6gV7YMQPIMrKWLZufhuNTtl-ClbuCkXHXI68OYBBR9flfuDheu0dn8cliOoc9DALMrhkZDoMZ0NIRlIoyMea=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2024-04-27T08:26:06",
+              "latitude": -17.842528,
+              "longitude": 25.269714,
+              "fileSize": 10292331,
+              "altitude": 992,
+              "country": "Zimbabwe",
+              "countryCode": "ZW",
+              "continent": "Africa",
+              "location": {
+                "v2": true,
+                "displayName": "Victoria Falls, Victoria Falls Municipality, Hwange, Matabeleland North Province, Zimbabwe",
+                "place": null,
+                "placeType": "highway: primary",
+                "road": null,
+                "neighbourhood": null,
+                "city": "Victoria Falls Municipality",
+                "county": "Hwange",
+                "region": "Matabeleland North Province",
+                "postcode": null,
+                "country": "Zimbabwe",
+                "countryCode": "ZW"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/532",
+                "iso": 51,
                 "focalLength": 4.4
               },
               "description": "Victoria Falls Municipality, Hwange, Matabeleland North Province, Zimbabwe.",
@@ -303457,6 +303457,2124 @@
                 "focalLength": 4.4
               },
               "description": "84th Street, Dyker Heights, New York, United States.",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Grand Central Terminal Tour July 2015",
+          "dates": "Friday, Jul 24, 2015",
+          "url": "https://photos.google.com/share/AF1QipOrnV2SFZOjOO71LSsIkxPevqB1ijnMp2gW0RgWW7GFfAuMbXF3d1J1bYOpjSTJfw?key=bHY3UXhBWXNRcXM2YVpwT1U1U2JfSEx3N0NZUC1B",
+          "coverImage": "https://lh3.googleusercontent.com/pw/AP1GczPpQdwwPcFnOeu_uhW2cys380iil9KIFXhsCxoSHy4BPGp1kNLLGcbSX8pQ6dY1WbkmNEsv-pDAzljtJrtcitY4xrlqAJhLIcCLmnruxsNDPDwFblhW=w600-h315-p-k",
+          "shortUrl": "https://goo.gl/photos/KYUixP8ejqWsAtmT9",
+          "notes": "",
+          "country": null,
+          "continent": null,
+          "averageLocation": null,
+          "photos": [
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPxn3DFDNDGLjhsMfJ0VoVmalSWvkeOXsuX0Ng3hCYRjx4VTiZ3UF62QFtujX8sehZAx2wCDukXPxVsYHzFiKv5vwnf1R38oFWW_2P9pMmAIhnjBtzc=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:05:05",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2378692,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 640,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczO4JuDmsOmlH2CzXUvW75n61553w0uWj4yAlQucCnwAHnf8yO2vs6UgG_P9R-xzkYc2YkNGSbhJ95WC6n14kEWqlfV1ozrKg8QD-iWjz2Motzx86EZO=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:05:17",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3631202,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 400,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczP1_3Yh_s9SrXAmGkkKue7mnh321bBNtZgPyRzD_AnW4xOOupPB1j380jTfg9qm3--qpBmvOAr9nR7bH39_doqTBdsK3ze4CwoHWhT5elA20Wcl48Pw=w1920-h1080",
+              "width": 1920,
+              "height": 1080,
+              "takenAt": null,
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 175964,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": null,
+              "lens": null,
+              "settings": {
+                "fNumber": null,
+                "exposureTime": null,
+                "iso": null,
+                "focalLength": null
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMooNRDiGsJ-5fnajvlrzl8bovKhjyC0G7Gg0bWVTYCqB1j_SXDx8zpd7sYyhL8iTi5Wn2jxLeB9K-WtUZxpt7RxFZ8mhKT12ZlDuYi6iTTFfGIz5zE=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:07:34",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2409902,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMD_30YZaRQ8vtxBK_L_PdyVkvrTSl0ikmMjdAgpk6cO4QbnNpQl1cR7F01TrGjeRq0pOy4T4a8Fj62kkATF_bMW2-UntHU1L_Ec2OAaxeJzR6smr6k=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:08:15",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3107873,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/40",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMkwZlOhpDdzoR4N4GaN0U5GpWo377_-XbjVCd2NElOdlvBYDxLdq8KGTZ6CtgA0c45JzpBELFKifuJAjwKuSoP8Z24W3i5KmkIhekkAGdJHBhb4uZc=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:13:07",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2211176,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPMYvpYqBeBNK9YJPOSP0zWsnKGE1Iaq-62JPglYlSORUQ7cTU-YzWiI8moTYo8H9jWnraFCk-FYfI1kWc3g6PI5tf8SJzcoEWrQ9DGYP-4awpp3cxb=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:13:25",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3288501,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/58",
+                "iso": 320,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNgUReN3i1tf6VxkOwdWKq1Ok_tyJGlo7L3P56nXupVeolRjwbRDU5MfR9qtxJRYQGTXXzjP_nC_VtyWvNaErfS4sPB2_O06JMcST-6nGHYSjlm9Nwd=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:14:13",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3192344,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/121",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczO0yj5y60IDTFr0sBmCOlDnpoxQ8kig92Ipuo6zRyE2lWZ7m6Z_tmYuKjO8RFJoVcZJRdZELz-DsJd7VzeBKm1Wv9TzBkY5m-fFXJjG-cYA-a6VOWYp=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:19:19",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2569920,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOwmGvgOYZXhsTORW7QWQwY-mV_s-lfEOI69fc480NcuMGAvtQ1oodh5_hDq1ODx5kod7JGlIQPY2yS6jp07PgA735VH-qK0uZK93OLXiT_LzeT-VQ6=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:26:41",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2386685,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 800,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOVkbQUEpURvuppRAHCLrzfSH7wRdy7HQNo1O0ktmT31FvDlSPIQa-wnRxi4skZHVT3e0P2szEppbYtIlReZQgrzy_PgmyCufuPOF0nBHYSBkof0TuJ=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:26:47",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2478406,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 800,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczODRAyXoJ_UfhF-azSA_I9PVTcMvfekbNTm1bULrHmR2N5fB_G3QgJuvf6acimlBeWq_WrofWT7gXx6CXGE0jSho0-7_d8gvsWWMQNtU5yQuwoCPZUM=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:36:01",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2831723,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/14",
+                "iso": 2500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNTre4ha02C7WcnRnW_vGU7vHIYfOHRyAbjEYl2cUExgEiU_qQMj41vD6sREFnUjfr_wHj-go4gIbxAlMpXQ9YKukF0MYoRap0slzAPo40xX5OXYV3l=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:36:37",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2307325,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/19",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPaKvMLhwsf8_Cs-B75xGFvsow0fkTr1yVZm98Lm6oU1pRL8BreWAjgEzinpJiudRYoBEOcB3UZAgfNW04l_IF2ATojNM5YwP5jmjKno1xiEQmFr-sI=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:36:40",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2380213,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPBZvGOl_rlZlbI5ntVI56ubTbMzaB0ERSjXm0mx9qQ3s1kc6wUVnCHaYj1-X0bQu3sU2pKX-D3KYmsRJCXJBETKz0WzPXl3IjvAodDC_pOrEj3pb4o=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:37:37",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2564254,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1250,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczM0xF1jxxxoUMgYcs09gnQX8644vZ6zl3_slLij5uWXD3JjkaUv1x8SZq7XH_3YahMaoS0JexW1V1C6b3mSH9q7Al5pbGar2QoJCEko-7aclYx3lvui=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:38:21",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2404194,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPoyEHZvJsNxBbzWyefb2A7a9GTtxJieJ3OLO4NQ4FpHcuqlh9ccW7EI0C42HZvzempgP-4fGjVMib0Jyhw0XZ24PLoQ4gYd2D4odL2nxIMx_8ZChVu=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:38:42",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2396258,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/16",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMfsXXMRxe375G_ySat7uMDwEFxUJKZ28xnZSaiU3uvqra99z5SFS4app7_jjfDcNeZ7A5QAu7j2RYR_qo4vW2-BlyDFMNwsaLVy_OAk4l1Nrw9WoJw=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:40:09",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2658518,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOjoffynZm9gnlM0ZEpun3vp1V0-FsL358gdiXalhZD2boirDE4Zo7Ax1cEGdB8PqzRJWIwlYD68rlhvl8NecNRJ5MroNifHDD867yoxdJLADrxPJO-=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:40:13",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2510587,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPPnIdeo8EpytFcx9bwXb8A2yO-hWTph4M8Gcsc0Dr142-iJJ0j524DS9rKRIaCPQxUJwihcKINtnZgjBi-cTkX8UMWvAEKgJfmH0jzpjWPo5Y-BVm4=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:42:58",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2224392,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMXnD-NiYiARbih6YpLH2dIW6Sqjzfl1POGFu8AjrbT2EvdiP8jNKnFA2VF3AmxsZ-hFpmQJ8KdTLsb38-O92qym-nMivrMtBgT0DE4SoxbXMU6EV5n=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T11:45:09",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2363376,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1250,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOn4uVJe5sR6gpgyUdVwddBQAhzS4fGZ0CBHBYOlxPAU12k3RQJNpOn-SvZw85xePUEaC647JeX6hPRU2KkYoeiyv_OBpX1_mXG7aqVgzpqs41MiOzT=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:45:27",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1862935,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOllm4Dq37FqFCdUhPeq-KsCpqpFAbuKybQUtPPSBVtEUkVJfhdS8sg30prZQ0T4tsYFHNkLAu2vGYtGrzKRLyCPDvFRyeqzRUuubsHzrRkaV7C4qSw=w1080-h1920",
+              "width": 1080,
+              "height": 1920,
+              "takenAt": "2015-07-24T11:55:37",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 736864,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/25",
+                "iso": 1000,
+                "focalLength": 2.9
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMP_jDY0-NMk_TD4GrxNS5MLlZJixufpnVcuZg1f4D68r_UYYsYb7UkBXLqEox3qXQwolNcOkWTZhpSvyZdRKHzuzVNT3Dc-JVFslC8PHbcAzuFVNIN=w1080-h1920",
+              "width": 1080,
+              "height": 1920,
+              "takenAt": "2015-07-24T11:55:49",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 743007,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/25",
+                "iso": 1250,
+                "focalLength": 2.9
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOJ_kCaxf1h9IAomHzxBWs7urk8hGpOhv9HvBYa2nXw4Y0_maB3gjmyKyxkrPuLuGsw7mU3EmktHSNgQteuDrQyKWwuB0RyLhHzlRU-_2qiIkDup3SH=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T11:56:00",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2610634,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 800,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNzdtBMUf-4cjVLMk_AYhQVdGPuXjrmSuU643xqZgPYap8ZADv5XF5TJ3tzsUSdDc-2n3ff8t8LRcVY5gy_S4GxqhVzY3krS8QadJXCkAbS-pj4wfAa=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T12:34:04",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2386333,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/19",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMaCS-wg_FYLogFQKAx57CizTo5Zh0aChxg9gFe7w9nwNrn8916Eq8yyuPKCk6y9BX6S1tE7BIy99PA9Pa7QZMYAzEswBkZcSXMoDPov1yKZambHttO=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T12:35:32",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2030148,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 800,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOGFJzPFUkd1x0jT_81KWGhxyn-xGCZa_IP62dwTXM2vuYmtGgapow63Jlz6hqlxxzWYp1P-o9vhgMEKKz-vUM1MNul97F5XXcplQ2MgaPUjNMF7opr=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T12:40:12",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2727667,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/14",
+                "iso": 2500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMrZCfjg9WzYf0hqI-TWXYbOVFRzwMVWLrW2hv84j2K42efONMPRpSbCD0fY3JbKfXaziQmvw-LjqTp0MHIxbs2RS-DpCnLiAkmHaGvsOfm3UisI-T6=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T12:41:18",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3067241,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/14",
+                "iso": 3200,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMFzt6bcQ-ZSke9jYv-pAZtyZNbHwnn3ZBk9xGBjdfNZg9c893GBiKdcsAYa7mWsP7fEOJgDnHnV8saBrfACR8IqXcGaVK1J1mkNeA7GACVQgbq_CJM=w1080-h1920",
+              "width": 1080,
+              "height": 1920,
+              "takenAt": "2015-07-24T12:41:43",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 661172,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/15",
+                "iso": 1600,
+                "focalLength": 2.9
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOH-IpqupaNYgkvihOs3uO_7kqGC43mQN7lOVTJ0ypW1WyTPmsIMDdumaWU41eyJG2_ubyEjE9IoB14zpwvipbzdqyQ2wmyvLrLNzolEgvE7XkpK36j=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T12:42:14",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2265382,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/14",
+                "iso": 3200,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczO1HDa0Egx0NpFQ0_fF1CPTIvzPT2xw0Zjjk0LN2R5vQ2jrZxY38Q2wUn_kDcQQwncObLKFWfbw3gvmjXJIAsPiGyZPD5btgiznQNNvu31GMQvGEVQN=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T12:47:58",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2683405,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/14",
+                "iso": 3200,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczO8L88Sf9szXmxQPZqWIOx3wqk_MN8oLJb0XvZtfR_HN6k9hF331wrTnLOpe8PNChbLFOxhbfC5ldzVcdIF3WCidPinGYoYpL7IK5Bn7Py1w9ciHwVM=w1080-h1920",
+              "width": 1080,
+              "height": 1920,
+              "takenAt": "2015-07-24T12:49:23",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 632466,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/15",
+                "iso": 1600,
+                "focalLength": 2.9
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczN0nL80Mafg-vztrAPeX0QZlNal21G8sT1AZySIgfLLTOUfPdLnfxm8kiEYZCRGXy6quhiw3O9t7FV6fRuBGTI9wUASIw9NsnpMbPgRQF6pbdIxUlDu=w1080-h1920",
+              "width": 1080,
+              "height": 1920,
+              "takenAt": null,
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 211029,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": null,
+              "lens": null,
+              "settings": {
+                "fNumber": null,
+                "exposureTime": null,
+                "iso": null,
+                "focalLength": null
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczN6XwE1RwS691KUtZu4tIgkUDOL44KTD8z9lMHGswNSE0o3maQAhvpiOQLwmU8OW_A4ZN0j8d60AIjV9Ql2FXzbZzNJxLq3UT8rARnapkMeKHi1aSnE=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:10:43",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3636110,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/382",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPE1X7dVaDO7yRUyny6jJ0ReDgmyw4KJAgAuhS-d441qu2Gr0zEdXE9U0w7XTNYQUi6Se0xbohXid3usTbtJEiKvZ7qp2IMnRj72Z1efr6aBAfoSfI6=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:11:02",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2063832,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/23",
+                "iso": 1000,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczM6wR3-RpRAe2awwPgMvNOEPMsOkscDuPX3WiLu6vA3MWCRxpCf2yTz6Q2xF4bcEoQ_zM_sh9leDf6AZsafqloxpYwtbeOISJC83km8Ovn1rcTqOkKc=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:18:47",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1957479,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPEMLVLrqXnuYrwvsCU7ACnTcHHvLasKRYHmi7WZN_sFF3S4QMXaBxUkg6Qr8bpVjK4asALyXypKSxVvJtMqKc9I8re71MQKU6bntzYaOmLCqe0FPdL=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:18:50",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2018311,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNw3aPFBygAhSTYbwNW8RHCk9LcAvG6u2GMDbHo8zCHPhg3OHBvcU1nlZy4tQus7boMlkGS1TxXBTrT5N7PmLMk5BrKgoXmEH-d2HyR3ZqoEdv_PcWS=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:18:54",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1921790,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNa16pI2iGSiBC331jwLqunP5Qzc7v9m9BDUeS1cl8eCs-YWj9chuks1LtFOvPbTLg7goorE-r9eeDBnxlIQnI7IVJuMxVrrJT4Eut3OPu0AFn0B7DX=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T13:38:19",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2656903,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/16",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMaN4v_G7FIfchuxCYEU-FyOFc0bFLeTeAkiVDET4xeKaEGaJSn_YjMXcWNXxlH0yUomy_PTHHvhfGjBP7oyTikN7cnpnrfkRWADaT20l4MovmFqRo8=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T13:41:02",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2997472,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/60",
+                "iso": 320,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczORaZ0SEQA4VKoiLATSGp7ETLtmT5UC4XZ0ybvXMhdFmmNLA5A18kFZdAl0sFE7qhukJ4F-kDfvhKa1XIgTe-Eg6BUxMBtjyhcpRh0nXIbzJMIWQi6k=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:42:45",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2183346,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMtVDa5cD944-lQdEDHvm810IRJ4sTXdLYkhsJEP_Y-Fc0gKrntCGOZowQy2R_e7wbiS8q1XHqGzzeMhOEtiMbMzcwdxdhPLyNyeIKqVDHdABGu7T2q=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T13:42:56",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2548249,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPxqLsVMMQBj6I8RWFaYOOA_cpzGSq4m1N1o1YIlbHyJS2LZZcSRShh1CRltd4TeycUBvQxtAruIrXSs8mlfQ17BDKUvR4LJd4ej3FOOMjbMb4mET3E=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T13:46:00",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2174894,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOHc68zXHcXeMwygYZQ6EqkbQovyE3tzUdYQ2lgypXrH6Cr2nNNuhd5zFXfIQ9HwWzIxaX4XkrE-SvUGRlgI9OwrtgssvitVF8XuA4VoPJZb1KoXQGS=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:46:03",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3621438,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/58",
+                "iso": 640,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOnoppNVyGklsIcXSfa2UK3d9TtJKZorti03_2rDDvASTOgmZWmMjnsQCdGGCRuBlmL0PgNYqtxsXiS_qVnvt56vh3MtKk9zYT1cGHfVjAuAqGGLvni=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:46:06",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3792942,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/58",
+                "iso": 640,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPlUjXEnQdf-l_BJzZCMzDxQw2RYgonqi8TE1SBZnFjZkF9x9UFnA1rDA9YHHp4SuVlaJgrBHPqPBWFAdyR1C_hFUwfMkAZhtvDoilwJVtge6XZair2=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2015-07-24T13:46:10",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3368597,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/30",
+                "iso": 400,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOI4BlNhHrhq_DFqbw_WRoj6z9BzJ331TrI1EYY3WQDVsMFcsL9O_mZXQA02JJRyDyZNPUdKnCIuyyg47snmx8wNakH9edIikCxTYcVIpXMs6UoOuWU=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:46:14",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3452465,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/58",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPpQdwwPcFnOeu_uhW2cys380iil9KIFXhsCxoSHy4BPGp1kNLLGcbSX8pQ6dY1WbkmNEsv-pDAzljtJrtcitY4xrlqAJhLIcCLmnruxsNDPDwFblhW=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:46:17",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 3741530,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 400,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNUwLZK7Jh_uD4q6df0rJ3JCcWuQ5Einyfg7maMKaNE7l9tF3ULq3khFg09cda-L2PaadMthYZXJRukt-UYvl0iBsix5IpYCM57rfuXNpKxrSMDOpYz=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T13:56:01",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 4003917,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 400,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMAX5KAU5kyhvDeURoEQWBFLseiAA-OPmww-wZWEIEctMGcwz6GjMFhBvZxv6_lyFfv8z6izJLCgOg3idF4ZlsoHv16ZOuRJPdj9XLQ3Guaq30KyorA=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2015-07-24T14:05:22",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2202500,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/29",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Grand Central Terminal Tour July 2015\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Virginia & North Carolina Hills Aug 2014",
+          "dates": "Aug 18 – 22, 2014",
+          "url": "https://photos.google.com/share/AF1QipMXQXY1lkEVNAVCC7o1QphTanuBMM5mszse21opzc_mBjBxHd2iH1bdzd59JDbJtA?key=eWVhVzRYRmMzZkNHZ1dxajIyZ0liblc3N1NnblpR",
+          "coverImage": "https://lh3.googleusercontent.com/pw/AP1GczPP4PIP1CPMHuRSslQWJEhAaogmFsDFmcWFP270AEbBipiFOu2yS-jM10EO2P-HzWvdc_KgHbVcvKZdFoMMvKsCKF82XbF6MTjLFKtsaoUre715wAJf=w600-h315-p-k",
+          "shortUrl": "https://photos.app.goo.gl/v84wnmq9t2Zdt2sU9",
+          "notes": "",
+          "country": null,
+          "continent": null,
+          "averageLocation": null,
+          "photos": [
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczN7rEHs9lAk599L47o96DkAwgXw6EeSBwLVb8cHkYbH65jfeZu85NTyCVPgmG-A2K1Qisan1UXvpt4YLjVZUgVa8Q7Y14zLtQqLj9Y5cuvRbnTi6NZz=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-18T11:07:34",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2247435,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/2174",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPP4PIP1CPMHuRSslQWJEhAaogmFsDFmcWFP270AEbBipiFOu2yS-jM10EO2P-HzWvdc_KgHbVcvKZdFoMMvKsCKF82XbF6MTjLFKtsaoUre715wAJf=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-18T12:04:10",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1785733,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/2439",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMR3MRBYSjl_5rmoJ3RGrjNRVyosU5LQFFglPpk2s54TDiCauhruY7yG406WfgT-2g-K1JjHCMxPNsgKSPu5PXFk9MoIJH7cFIXl7-Q1ewcrkkxX5se=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-18T12:09:24",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2371708,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/1961",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOnDsrciUsqsGWJLsLU3GC2ipGbZcJDFDNNfSl0SqpPBJFdylx4GaaFsc_dBTF6B0Z0uPyOQ6vOQdrEu0wRDxBsAPDup4i_zOEjiUrH3WXKJ61xuEwy=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-18T12:54:34",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1634825,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/833",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczN9nS7RJ40lmiYNGus0vN-rkVZ6ICe9E-nc0VLyD1fQLKNzbkZcB7AU6tW01LxnI9LwMg97uj4StH_wK6Y8Hht6vokmzAYILr8UejJKFozucanMhRiV=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-22T13:57:32",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2112054,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/5000",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPE2tnBOBn21j8AH8i95EsofPyKSyNhUGA26qx1j6ExQjJpBFws0OBwPsHU7Crjr2x4QP-bOEuKNE5VJc1rIGtB2NOAFDRKNvjJ1SqllRwrSesmwdCZ=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-08-22T13:58:50",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1808482,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/12500",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNlN9H8mSbgPKvUw815nGEAvMnPTzheE_UlKUTfOT8zgPqNRDhy8sRXgWXmP7Y1rZviLFIHaSHRGOdaKOwMtWU8Px6D1Nt-H439GxlW9lvgByAyaMiK=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-22T14:00:31",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1995677,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/6667",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMnJN7Z50CHsHW00ODtSn0lhHgfbn1NJ0QoOfWJ6VqV8V-N1Z0AFuOozqat4QgxT4PuPFPCV3kKz_TITUJLhtt87HJxOqfP3WNHzzwGGKJGMDFyGogj=w1689-h3000",
+              "width": 1689,
+              "height": 3000,
+              "takenAt": "2014-08-22T14:01:39",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 871623,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": null,
+                "exposureTime": null,
+                "iso": null,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczN41niEhXn8efJy9zBI3qeaF8qPp_a-3lsLpcysYnKSjcLKJ7qjbdJR60zwn3M_8q-pezUklz8e8m58eAVWYsEjAyuLZi-CklDikiHTBehvB1zib3Jm=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-08-22T14:03:09",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2084541,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/7692",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMY90-pT_S1emRflD7c3SrcRGrlyuudU6a-LqK1FRJMt2Hgl2GKr1hawVQsgSjvS9F_BJ91U5r4RfdGAdRbHgcBVBT1_VDbjeVUO0pgx9_STXABUz2F=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-22T14:10:54",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2911900,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/2703",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOH8HQCrKJTiMnQwCuzPD9tKwpT-P9j6PnfduWE-V2UTLeDYWmym-eiOEgv4K7wVarKSAvViEVgDYWatgmUj0G1zCI077LlwSXAmW0dhBOaAKiLWRqZ=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-08-22T14:11:49",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2313717,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/8333",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPpyfNXBRSChsoC97u53ZIFA8gOmHKxnaiDuq6llivKpIQWEI8vNbf07eoVR-9ISlg-VN8TIak4J11JhufGC09xSlIBlIe9X9PcftWgK58dKxRR40S6=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-08-22T14:15:11",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 2087977,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/4167",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPDZ619qU8RqTbhGaRiSsvbY6G5hfRBdf9iyJcI9JuHKD8DcO9j-tDAr7_pUHYx1MAnbH2cbDEmaGSsiz22DPiWY2BOPSVSEZgxCS9Tku289vUUlFli=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-08-22T20:37:42",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1755812,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/60",
+                "iso": 640,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Virginia & North Carolina Hills Aug 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nashville April 2014",
+          "dates": "Apr 17 – 19, 2014",
+          "url": "https://photos.google.com/share/AF1QipN3-FaBghF-khv8HpOrknp_vLstu7HLsWgarwt56bnY89Qrn9X9ZUamDAKcG3v0Rg?key=SWM5VE9OTGF4VjlYbjE5VWJHeEl1OFhDUTNESWtB",
+          "coverImage": "https://lh3.googleusercontent.com/pw/AP1GczOjZ47tvtHLy_iX_oXikOPaXZPrmsjUApIzTP1SjwBM5kmtyTUQoRMHAIgVgM5aN-nclS7PvpWopbA4w7dKgTaaFPZyWaVIDMGC5DHfy4tx37aFgS3z=w600-h315-p-k",
+          "shortUrl": "https://photos.app.goo.gl/NMXWGcNmyQJUAd4T9",
+          "notes": "",
+          "country": null,
+          "continent": null,
+          "averageLocation": null,
+          "photos": [
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNCgPZAgFoUemHL0cFn6vIHf8Mf9v-a4u-dwXHHjZ2iZuOIfSYLOItZRdopP99kfIOSM1qzSQPljZ2NpiUaSBiMDoBgUGsMmtFpEAb62FqeQtjp47Gl=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-17T11:00:16",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 981890,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/33",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPJoQ6kZTlwSwlWLNb519Aopvr5DmfSECQTacOpU6-adCs1RMFr5q_WyAgOIs1n75bFMV0b_LV58CtQbLehlsbM2O5z_AkALtFgFhTB9LsT3k6X1YCV=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-04-17T10:55:25",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1362275,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/40",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPixZPupjuzx0mssz60za_lADCAjogrEsYAQ16X12d7yJvJuIKxik44hJCNMwjsk31Gt3T5iKfyxtUQotI4RzjTxSoEFBYC2W8zHugXyT5m8ofwFsm-=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-17T10:58:12",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1275778,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/47",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNSq35C6wUk1ot7xJi2-_YPC3fMgmCsDDBc2vNIJmmKvzYjis-0BT2PInbdPfmIRFg_tjV7RrTAOSTsYFLYGj2wyLBIQ2j6X5JVBKm8BfNIbh7JO-H5=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-04-17T11:02:01",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1079859,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/40",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMFsxtgaalcLfMqAtBlsW_U4aLgIeIOZEwWwJZfzQSLxppunrNzQDDShnHIYjFoMxMkNCpFFihF_aZB4jC-kSwfjNTrFU1ieLXxVKvLIumncir5pdcr=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-17T11:04:32",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1195974,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/27",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOjZ47tvtHLy_iX_oXikOPaXZPrmsjUApIzTP1SjwBM5kmtyTUQoRMHAIgVgM5aN-nclS7PvpWopbA4w7dKgTaaFPZyWaVIDMGC5DHfy4tx37aFgS3z=w1152-h2048",
+              "width": 1152,
+              "height": 2048,
+              "takenAt": "2014-04-17T12:22:28",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 358442,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 200,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPnIJqaDLX41f5nWmQCbwVFvpMWxzoE5VwxIsnNgCnh2n9ja0Q2NP70hp6JkEEViNGGHABLs3JGIGvjUasw5PlPKxvJeDCuLBJEPQRevARWM8SxnjuX=w1152-h2048",
+              "width": 1152,
+              "height": 2048,
+              "takenAt": "2014-04-18T09:33:25",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 508877,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/405",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczO1ht5DfpScdenCRyZjYDVvg-W23lZhJ0hzRywNjdxmnBh6Vo22tQwj84xHP_FHbQqOCGMBCSYhThAARJYG0dXL6clKqcyaAUGy-dDukp7QZPm7TFB4=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-18T10:26:50",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1586637,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/690",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOREg8TiwgOHtGw-lKSw1AkmTXAzAoLKFzVVS522u7sB-qblzYiLd2ljUoHO65YGkbyCr5k8CkAF6v5rBZJ4-C5s3tnclLM5Nq3B9ND8FeZX6HuTZHX=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-18T10:27:14",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 838103,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/709",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMT-ygrCNJJnCKd0mqJno5DdeVPMdq_G6K0Me8GYPk_GETg_6C17BCusxSc6MKD4zTiGUCJ2UvqxNsfpW_j7JKlE4A0_M3mzlbUpBEBIhdLHd_IX2Ii=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-18T15:29:33",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1061758,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/38",
+                "iso": 200,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNPmHGrk6tFJoiTENaSDLEtwNTuDtCHRUVS5UhvB-S6wzQ6NmWBZ-MSJIUUH2tavqPCOpjmTElgKherY3YyaQ6-P_UvUB-CztWZu7jgjDJpzhlmum5G=w2432-h4320",
+              "width": 2432,
+              "height": 4320,
+              "takenAt": "2014-04-18T17:50:18",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 989342,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/48",
+                "iso": 500,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOEPa9M9G9q3lATSQPjaemqvimnO9RYfBQtyEDXdUpt3L_J1dNoaidMjMna7aSkOhzpreN6HZ3ZekLlfjVNC2kmJBKPPupe4-qwJue6_2lUTvjnJE9R=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-19T13:03:30",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 1777667,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/585",
+                "iso": 160,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNR78m8MjWqvaNBbgIUQhqmkjo2CGVxI-5EKA_EX0vjI_M1qH9WfwLL8KGcmA5N93Q0yDA6axZSl99vb2-21aFNN0BjrNXcJDhZMkRgpGSrCA5SQMnS=w1920-h1080",
+              "width": 1920,
+              "height": 1080,
+              "takenAt": "2014-04-19T22:28:21",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 269259,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/15",
+                "iso": 1250,
+                "focalLength": 2.9
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
               "notes": {
                 "album": "",
                 "photo": ""

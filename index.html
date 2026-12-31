@@ -222,7 +222,9 @@ function Stats({trips,onPick}){
 // The API needs a key (https://console.cloud.google.com/google/maps-apis -> enable "Maps JavaScript API").
 // Provide it once: it is read from ?key=... in the page address, or typed into the box below
 // (then remembered in this browser).
-const APP_VERSION=11;   // Claude: bump this by 1 every time a new version of index.html is produced
+const APP_VERSION=12;   // Claude: bump this by 1 every time a new version of index.html is produced
+// Which JSON file to show: open the page as  index.html?file=other.json  (default: trips.json, next to this page)
+const DATA_FILE=(()=>{ try{ return new URLSearchParams(location.search).get('file')||'trips.json'; }catch{ return 'trips.json'; } })();
 const GOOGLE_MAPS_KEY='AIzaSyAJ7Cl38prkz4-cQcU4HlZ-Ha0IqpG7rLk';   // built-in key; ?key=... in the address or a saved key overrides it
 const getKey=()=>{ try{ return new URLSearchParams(location.search).get('key')||localStorage.getItem('gmapsKey')||GOOGLE_MAPS_KEY; }catch{ return GOOGLE_MAPS_KEY; } };
 let gmapsPromise=null;
@@ -437,7 +439,7 @@ function RandomView({trips,onGo,auto,onlyGps,debug}){
   useEffect(()=>{ const k=e=>{ if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT') return;
       if(e.key==='ArrowRight') live.current.next(); if(e.key==='ArrowLeft') live.current.back(); };
     window.addEventListener('keydown',k); return ()=>window.removeEventListener('keydown',k); },[]);
-  if(!list.length) return <div className="note">No photos in trips.json yet.</div>;
+  if(!list.length) return <div className="note">No photos in {DATA_FILE} yet.</div>;
   if(!photo) return <div className="note">Loading…</div>;
   const place=photo.location&&[photo.location.city,photo.location.region,photo.location.country].filter(Boolean).join(', ');
   return <div className="rand" ref={box} style={lw?{'--lw':lw+'px'}:undefined}>
@@ -547,7 +549,8 @@ function Settings({auto,setAuto,onlyGps,setOnlyGps,debug,setDebug,updated,tripsU
     <div className="opt"><label><input type="checkbox" checked={debug} onChange={e=>setDebug(e.target.checked)}/> <b>Debug</b></label>
       <small>Random tab: show the “Random photos shown” count and the photo’s file size.</small></div>
     {tripsUrl&&<div className="opt"><b>Trips website</b> <a href={tripsUrl} target="_blank" rel="noopener" style={{color:'#1c6dd0'}}>{tripsUrl}</a><small>The page all the trips in this data were collected from.</small></div>}
-    <div className="opt"><b>Data last updated</b> {updated?new Date(updated).toLocaleString():'unknown'}<small>When trips.json was last written by the scraper{updated?'.':' (run the scraper again to add this date).'}</small></div>
+    <div className="opt"><b>Data file</b> {DATA_FILE}<small>Open the page with <code>?file=other.json</code> to show a different data file.</small></div>
+    <div className="opt"><b>Data last updated</b> {updated?new Date(updated).toLocaleString():'unknown'}<small>When {DATA_FILE} was last written by the scraper{updated?'.':' (run the scraper again to add this date).'}</small></div>
     <div className="opt"><b>Version</b> {APP_VERSION}<small>Goes up by one each time a new version of this page is made.</small></div>
   </div>;
 }
@@ -564,11 +567,11 @@ function App(){
   const endSplit=()=>{ setDrag(false); try{localStorage.setItem('panelSize',JSON.stringify(size));}catch{} };
   const [hover,setHover]=useState(null),[tab,setTab]=useState('random'),[bounds,setBounds]=useState(null),[onlyView,setOnlyView]=useState(true),[stamp,setStamp]=useState('');
   const lastText=useRef(''), fromFile=useRef(false);
-  const loadServer=initial=>fetch('trips.json?'+Date.now(),{cache:'no-store'})
+  const loadServer=initial=>fetch(DATA_FILE+(DATA_FILE.includes('?')?'&':'?')+Date.now(),{cache:'no-store'})
     .then(r=>{if(!r.ok)throw 0;return r.text()})
     .then(tx=>{ if(fromFile.current) return; setStamp(new Date().toLocaleTimeString());
       if(tx!==lastText.current){lastText.current=tx;setData(fixData(JSON.parse(tx)));setErr('');} })
-    .catch(()=>{ if(initial) setErr('Could not load trips.json automatically (open this page through a local web server) – or choose the file below.'); });
+    .catch(()=>{ if(initial) setErr('Could not load '+DATA_FILE+' automatically (open this page through a local web server) – or choose the file below.'); });
   useEffect(()=>{loadServer(true)},[]);
   // whenever the map moves / zooms / is resized: re-read trips.json (debounced)
   useEffect(()=>{ if(!bounds) return; const id=setTimeout(()=>loadServer(false),400); return ()=>clearTimeout(id); },[bounds]);

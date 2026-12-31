@@ -1,5 +1,5 @@
 {
-  "dataLastUpdated": "2026-12-31T12:55:55.952Z",
+  "dataLastUpdated": "2026-12-31T22:18:38.841Z",
   "tripsUrl": "https://sites.google.com/view/myworldtravels/our-trips",
   "trips": [
     {
@@ -1935,7 +1935,7 @@
               "takenAt": null,
               "latitude": null,
               "longitude": null,
-              "fileSize": null,
+              "fileSize": 425687,
               "altitude": null,
               "country": null,
               "countryCode": null,
@@ -1943,13 +1943,17 @@
               "location": null,
               "camera": null,
               "lens": null,
-              "settings": null,
+              "settings": {
+                "fNumber": null,
+                "exposureTime": null,
+                "iso": null,
+                "focalLength": null
+              },
               "description": "Location unknown (album \"Baku Azerbaijan July 2026\").",
               "notes": {
                 "album": "",
                 "photo": ""
-              },
-              "metadataError": "fetch failed"
+              }
             },
             {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczODZ0QnCyd8X1udWvzRpfopnSJtaAMeKcPfdREQVbzWiRhAEdPieBQ-1RvVcVSt83-Y0318UEIb69iBqPcMiMioRIby1PnLbVq0ujCCm3f3CHqV2CFL=w4032-h3024",
@@ -42362,33 +42366,6 @@
           "averageLocation": null,
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczNCgPZAgFoUemHL0cFn6vIHf8Mf9v-a4u-dwXHHjZ2iZuOIfSYLOItZRdopP99kfIOSM1qzSQPljZ2NpiUaSBiMDoBgUGsMmtFpEAb62FqeQtjp47Gl=w4320-h2432",
-              "width": 4320,
-              "height": 2432,
-              "takenAt": "2014-04-17T11:00:16",
-              "latitude": null,
-              "longitude": null,
-              "fileSize": 982598,
-              "altitude": null,
-              "country": null,
-              "countryCode": null,
-              "continent": null,
-              "location": null,
-              "camera": "Motorola XT1030",
-              "lens": null,
-              "settings": {
-                "fNumber": 2.4,
-                "exposureTime": "1/33",
-                "iso": 1600,
-                "focalLength": 4.5
-              },
-              "description": "Location unknown (album \"Nashville April 2014\").",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczPJoQ6kZTlwSwlWLNb519Aopvr5DmfSECQTacOpU6-adCs1RMFr5q_WyAgOIs1n75bFMV0b_LV58CtQbLehlsbM2O5z_AkALtFgFhTB9LsT3k6X1YCV=w2432-h4320",
               "width": 2432,
               "height": 4320,
@@ -42433,6 +42410,33 @@
               "settings": {
                 "fNumber": 2.4,
                 "exposureTime": "1/47",
+                "iso": 1600,
+                "focalLength": 4.5
+              },
+              "description": "Location unknown (album \"Nashville April 2014\").",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNCgPZAgFoUemHL0cFn6vIHf8Mf9v-a4u-dwXHHjZ2iZuOIfSYLOItZRdopP99kfIOSM1qzSQPljZ2NpiUaSBiMDoBgUGsMmtFpEAb62FqeQtjp47Gl=w4320-h2432",
+              "width": 4320,
+              "height": 2432,
+              "takenAt": "2014-04-17T11:00:16",
+              "latitude": null,
+              "longitude": null,
+              "fileSize": 982598,
+              "altitude": null,
+              "country": null,
+              "countryCode": null,
+              "continent": null,
+              "location": null,
+              "camera": "Motorola XT1030",
+              "lens": null,
+              "settings": {
+                "fNumber": 2.4,
+                "exposureTime": "1/33",
                 "iso": 1600,
                 "focalLength": 4.5
               },
@@ -178996,46 +179000,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczMoojucc35AQLaW1IBu6QAkrBvVf7NBHjMoHYwTqJz27xBMfDDJ9uT5GbpkvrbYAx5ICDYo05xysYQvdwcOw5jkdKX3kWZL5p_QrCWnXax_ka12GiND=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2024-01-22T08:20:04",
-              "latitude": -43.610192,
-              "longitude": 172.720042,
-              "fileSize": 2694103,
-              "altitude": 17.9,
-              "country": "New Zealand",
-              "countryCode": "NZ",
-              "continent": "Oceania",
-              "location": {
-                "v2": true,
-                "displayName": "Cruise Ship Berth, Z Wharf, Lyttelton Port, Lyttelton, Banks Peninsula Community, Christchurch City, Canterbury, 8082, New Zealand",
-                "place": "Cruise Ship Berth",
-                "placeType": "man made: pier",
-                "road": "Z Wharf",
-                "neighbourhood": null,
-                "city": "Banks Peninsula Community",
-                "county": "Christchurch City",
-                "region": "Canterbury",
-                "postcode": "8082",
-                "country": "New Zealand",
-                "countryCode": "NZ"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/731",
-                "iso": 51,
-                "focalLength": 4.4
-              },
-              "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNfb4b11U0H8bwAwXQ2zsxcnKAB8hb0yXX5bEiv7d0fWChvfiaNWjpp6pQf_OlVsNLmMcjVcflOdL-fwNgedBWRDTauDLDT8lvh3PSQ4J9h1yvLAr7x=w3024-h4032",
               "width": 3024,
               "height": 4032,
@@ -179067,6 +179031,46 @@
                 "fNumber": 1.7,
                 "exposureTime": "1/312",
                 "iso": 60,
+                "focalLength": 4.4
+              },
+              "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMoojucc35AQLaW1IBu6QAkrBvVf7NBHjMoHYwTqJz27xBMfDDJ9uT5GbpkvrbYAx5ICDYo05xysYQvdwcOw5jkdKX3kWZL5p_QrCWnXax_ka12GiND=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2024-01-22T08:20:04",
+              "latitude": -43.610192,
+              "longitude": 172.720042,
+              "fileSize": 2694103,
+              "altitude": 17.9,
+              "country": "New Zealand",
+              "countryCode": "NZ",
+              "continent": "Oceania",
+              "location": {
+                "v2": true,
+                "displayName": "Cruise Ship Berth, Z Wharf, Lyttelton Port, Lyttelton, Banks Peninsula Community, Christchurch City, Canterbury, 8082, New Zealand",
+                "place": "Cruise Ship Berth",
+                "placeType": "man made: pier",
+                "road": "Z Wharf",
+                "neighbourhood": null,
+                "city": "Banks Peninsula Community",
+                "county": "Christchurch City",
+                "region": "Canterbury",
+                "postcode": "8082",
+                "country": "New Zealand",
+                "countryCode": "NZ"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/731",
+                "iso": 51,
                 "focalLength": 4.4
               },
               "description": "Cruise Ship Berth, Z Wharf, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand (man made: pier).",
@@ -210830,46 +210834,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczMZnBE1X0ZixOsM9td7L4tsy5uC4lMv86wzNNArheNsruxRMGX035bDR6Kh8QfJWxB7A9Mf_NtKslaknDU8i-RjmoKHFW-DFwF3RC64eE4Sj9uZfu2Q=w3264-h2448",
-              "width": 3264,
-              "height": 2448,
-              "takenAt": "2024-02-24T17:01:17",
-              "latitude": 35.905997,
-              "longitude": 14.512694,
-              "fileSize": 1761536,
-              "altitude": 48.9,
-              "country": "Malta",
-              "countryCode": "MT",
-              "continent": "Europe",
-              "location": {
-                "v2": true,
-                "displayName": "The Chophouse, Pjazza Tigné, Sliema, Eastern Region, TPO 0001, Malta",
-                "place": "The Chophouse",
-                "placeType": "amenity: restaurant",
-                "road": "Pjazza Tigné",
-                "neighbourhood": null,
-                "city": "Sliema",
-                "county": null,
-                "region": null,
-                "postcode": "TPO 0001",
-                "country": "Malta",
-                "countryCode": "MT"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) front camera 2.57mm f/2.0",
-              "settings": {
-                "fNumber": 2,
-                "exposureTime": "1/341",
-                "iso": 41,
-                "focalLength": 2.6
-              },
-              "description": "The Chophouse, Pjazza Tigné, Sliema, Malta (amenity: restaurant).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczMxlD13tE3OajogOPbDxTU0W7cATR763KF3hHSMb1G2WwQhIPRkCxGHJbCT7IUyN-jtAdRwZ9sv7tCMwzrmN8rZ9cjGOecwf79Od72WmFMU_zFyHJVX=w4032-h3024",
               "width": 4032,
               "height": 3024,
@@ -211062,6 +211026,46 @@
                 "exposureTime": "1/1170",
                 "iso": 76,
                 "focalLength": 4.4
+              },
+              "description": "The Chophouse, Pjazza Tigné, Sliema, Malta (amenity: restaurant).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMZnBE1X0ZixOsM9td7L4tsy5uC4lMv86wzNNArheNsruxRMGX035bDR6Kh8QfJWxB7A9Mf_NtKslaknDU8i-RjmoKHFW-DFwF3RC64eE4Sj9uZfu2Q=w3264-h2448",
+              "width": 3264,
+              "height": 2448,
+              "takenAt": "2024-02-24T17:01:17",
+              "latitude": 35.905997,
+              "longitude": 14.512694,
+              "fileSize": 1761536,
+              "altitude": 48.9,
+              "country": "Malta",
+              "countryCode": "MT",
+              "continent": "Europe",
+              "location": {
+                "v2": true,
+                "displayName": "The Chophouse, Pjazza Tigné, Sliema, Eastern Region, TPO 0001, Malta",
+                "place": "The Chophouse",
+                "placeType": "amenity: restaurant",
+                "road": "Pjazza Tigné",
+                "neighbourhood": null,
+                "city": "Sliema",
+                "county": null,
+                "region": null,
+                "postcode": "TPO 0001",
+                "country": "Malta",
+                "countryCode": "MT"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) front camera 2.57mm f/2.0",
+              "settings": {
+                "fNumber": 2,
+                "exposureTime": "1/341",
+                "iso": 41,
+                "focalLength": 2.6
               },
               "description": "The Chophouse, Pjazza Tigné, Sliema, Malta (amenity: restaurant).",
               "notes": {
@@ -248513,46 +248517,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczMl4FS69kaqc8oYo7In9wuWDZRScfdawcApILEZwquNhRnAE0FLmzrDfnh_SqULf5y1eJsz62kIuLPnh7cokZFJjLswJ52U-rnjHTqNm8H_JPiSHq2-=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2023-08-24T14:21:44",
-              "latitude": 51.203622,
-              "longitude": 3.220783,
-              "fileSize": 4331959,
-              "altitude": 50,
-              "country": "Belgium",
-              "countryCode": "BE",
-              "continent": "Europe",
-              "location": {
-                "v2": true,
-                "displayName": "18, Oostmeers, Onze-Lieve-Vrouwekwartier, Brugge-Centrum, Brugge, Bruges, Brugge, West Flanders, Flanders, 8000, Belgium",
-                "place": null,
-                "placeType": null,
-                "road": "Oostmeers",
-                "neighbourhood": "Onze-Lieve-Vrouwekwartier",
-                "city": "Bruges",
-                "county": "Brugge",
-                "region": "West Flanders",
-                "postcode": "8000",
-                "country": "Belgium",
-                "countryCode": "BE"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/2924",
-                "iso": 61,
-                "focalLength": 4.4
-              },
-              "description": "Oostmeers, Onze-Lieve-Vrouwekwartier, Bruges, Brugge, West Flanders, Belgium.",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczPnjqNYk4KRNKS9fJi8HS6R4pHyvhJRCneE6jW99vdbhGImEprxdriWQmNB7iOs_Mvz2jwLPAt-JGlCe4I1Yz5yXQkLHlqbOgX8aeOjJD7vnRyaKpBq=w3024-h4032",
               "width": 3024,
               "height": 4032,
@@ -248587,6 +248551,46 @@
                 "focalLength": 4.4
               },
               "description": "Rue du Marché aux Herbes - Grasmarkt, Quartier du Centre - Centrumwijk, Brussels, Brussels-Capital, Belgium.",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczMl4FS69kaqc8oYo7In9wuWDZRScfdawcApILEZwquNhRnAE0FLmzrDfnh_SqULf5y1eJsz62kIuLPnh7cokZFJjLswJ52U-rnjHTqNm8H_JPiSHq2-=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2023-08-24T14:21:44",
+              "latitude": 51.203622,
+              "longitude": 3.220783,
+              "fileSize": 4331959,
+              "altitude": 50,
+              "country": "Belgium",
+              "countryCode": "BE",
+              "continent": "Europe",
+              "location": {
+                "v2": true,
+                "displayName": "18, Oostmeers, Onze-Lieve-Vrouwekwartier, Brugge-Centrum, Brugge, Bruges, Brugge, West Flanders, Flanders, 8000, Belgium",
+                "place": null,
+                "placeType": null,
+                "road": "Oostmeers",
+                "neighbourhood": "Onze-Lieve-Vrouwekwartier",
+                "city": "Bruges",
+                "county": "Brugge",
+                "region": "West Flanders",
+                "postcode": "8000",
+                "country": "Belgium",
+                "countryCode": "BE"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/2924",
+                "iso": 61,
+                "focalLength": 4.4
+              },
+              "description": "Oostmeers, Onze-Lieve-Vrouwekwartier, Bruges, Brugge, West Flanders, Belgium.",
               "notes": {
                 "album": "",
                 "photo": ""
@@ -251507,46 +251511,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczND7Q0pM-UjcgvIh0AiSV6y9Mgzen3Nu6AhbaxhXSIkkQySW1V2S6o8I8ploXqRzDKTLSYzfxiZWE_tzIzNmzN1T6PR78w53N2SYJ-xxwUTDa_Ey3Aa=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2023-08-31T09:39:33",
-              "latitude": 53.343767,
-              "longitude": -6.261006,
-              "fileSize": 5741360,
-              "altitude": 67.3,
-              "country": "Republic of Ireland",
-              "countryCode": "IE",
-              "continent": "Europe",
-              "location": {
-                "v2": true,
-                "displayName": "Saint Andrew Street Post Office, 19-24, Saint Andrew Street, Royal Exchange A ED, Dublin, County Dublin, Leinster, D02 C868, Ireland",
-                "place": "Saint Andrew Street Post Office",
-                "placeType": "amenity: post office",
-                "road": "Saint Andrew Street",
-                "neighbourhood": "Royal Exchange A ED",
-                "city": "Dublin",
-                "county": "County Dublin",
-                "region": null,
-                "postcode": "D02 C868",
-                "country": "Ireland",
-                "countryCode": "IE"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/585",
-                "iso": 64,
-                "focalLength": 4.4
-              },
-              "description": "Saint Andrew Street Post Office, Saint Andrew Street, Royal Exchange A ED, Dublin, County Dublin, Ireland (amenity: post office).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczOJXLj7iz8F8eHoG7M_Y5l7xsmJubTrWbpNqutHMC5osgBAKXcvojkoRT-T_RrS7Nl7-FcbdayS7c9jdJw6jFWyOFbnhXVFKh8WM9GUNGkE9N1VMt29=w2448-h3264",
               "width": 2448,
               "height": 3264,
@@ -251581,6 +251545,46 @@
                 "focalLength": 2.6
               },
               "description": "Bridge Street Lower, Merchants Quay A ED, Dublin, County Dublin, Ireland.",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczND7Q0pM-UjcgvIh0AiSV6y9Mgzen3Nu6AhbaxhXSIkkQySW1V2S6o8I8ploXqRzDKTLSYzfxiZWE_tzIzNmzN1T6PR78w53N2SYJ-xxwUTDa_Ey3Aa=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2023-08-31T09:39:33",
+              "latitude": 53.343767,
+              "longitude": -6.261006,
+              "fileSize": 5741360,
+              "altitude": 67.3,
+              "country": "Republic of Ireland",
+              "countryCode": "IE",
+              "continent": "Europe",
+              "location": {
+                "v2": true,
+                "displayName": "Saint Andrew Street Post Office, 19-24, Saint Andrew Street, Royal Exchange A ED, Dublin, County Dublin, Leinster, D02 C868, Ireland",
+                "place": "Saint Andrew Street Post Office",
+                "placeType": "amenity: post office",
+                "road": "Saint Andrew Street",
+                "neighbourhood": "Royal Exchange A ED",
+                "city": "Dublin",
+                "county": "County Dublin",
+                "region": null,
+                "postcode": "D02 C868",
+                "country": "Ireland",
+                "countryCode": "IE"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/585",
+                "iso": 64,
+                "focalLength": 4.4
+              },
+              "description": "Saint Andrew Street Post Office, Saint Andrew Street, Royal Exchange A ED, Dublin, County Dublin, Ireland (amenity: post office).",
               "notes": {
                 "album": "",
                 "photo": ""
@@ -270709,46 +270713,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczPLImMGhSfvWbPSuKWOHW3V9NOaJQElqJbYc0WVnn7OYUSET20E7g2SLFhFq3MqWWkHN0XntQ3OIjF2QUO-PPsU2RS3Xr9vwJqdXflkq44F8hwpmhfG=w3024-h4032",
-              "width": 3024,
-              "height": 4032,
-              "takenAt": "2022-02-19T11:12:23",
-              "latitude": 18.481378,
-              "longitude": -69.843636,
-              "fileSize": 5495634,
-              "altitude": 6,
-              "country": "Dominican Republic",
-              "countryCode": "DO",
-              "continent": "North America",
-              "location": {
-                "v2": true,
-                "displayName": "Los Tres Ojos, Avenida Las Américas, Reparto Los Tres Ojos, Valle del Este, Santo Domingo Este, Santo Domingo, 03006, Dominican Republic",
-                "place": "Los Tres Ojos",
-                "placeType": "natural: cave entrance",
-                "road": "Avenida Las Américas",
-                "neighbourhood": "Reparto Los Tres Ojos",
-                "city": "Santo Domingo Este",
-                "county": null,
-                "region": "Santo Domingo",
-                "postcode": "03006",
-                "country": "Dominican Republic",
-                "countryCode": "DO"
-              },
-              "camera": "Google Pixel 4a (5G)",
-              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
-              "settings": {
-                "fNumber": 1.7,
-                "exposureTime": "1/120",
-                "iso": 62,
-                "focalLength": 4.4
-              },
-              "description": "Los Tres Ojos, Avenida Las Américas, Reparto Los Tres Ojos, Santo Domingo Este, Santo Domingo, Dominican Republic (natural: cave entrance).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNQclQGln2tfw5o8j4CPdLyebmrhk2eWzXwnu5w-2ZOfBx27Z63K_EETXk_lTImBFRQGw_523TpooLFtiyfMwrhFOXJ3CXoRt1sQz80gR6fr6GzBM5s=w3264-h2448",
               "width": 3264,
               "height": 2448,
@@ -270783,6 +270747,46 @@
                 "focalLength": 2.6
               },
               "description": "Grand Palladium Bavaro Hotel, Avenida Francia, Los Corales, Higüey, La Altagracia, Dominican Republic (tourism: hotel).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPLImMGhSfvWbPSuKWOHW3V9NOaJQElqJbYc0WVnn7OYUSET20E7g2SLFhFq3MqWWkHN0XntQ3OIjF2QUO-PPsU2RS3Xr9vwJqdXflkq44F8hwpmhfG=w3024-h4032",
+              "width": 3024,
+              "height": 4032,
+              "takenAt": "2022-02-19T11:12:23",
+              "latitude": 18.481378,
+              "longitude": -69.843636,
+              "fileSize": 5495634,
+              "altitude": 6,
+              "country": "Dominican Republic",
+              "countryCode": "DO",
+              "continent": "North America",
+              "location": {
+                "v2": true,
+                "displayName": "Los Tres Ojos, Avenida Las Américas, Reparto Los Tres Ojos, Valle del Este, Santo Domingo Este, Santo Domingo, 03006, Dominican Republic",
+                "place": "Los Tres Ojos",
+                "placeType": "natural: cave entrance",
+                "road": "Avenida Las Américas",
+                "neighbourhood": "Reparto Los Tres Ojos",
+                "city": "Santo Domingo Este",
+                "county": null,
+                "region": "Santo Domingo",
+                "postcode": "03006",
+                "country": "Dominican Republic",
+                "countryCode": "DO"
+              },
+              "camera": "Google Pixel 4a (5G)",
+              "lens": "Pixel 4a (5G) back camera 4.38mm f/1.73",
+              "settings": {
+                "fNumber": 1.7,
+                "exposureTime": "1/120",
+                "iso": 62,
+                "focalLength": 4.4
+              },
+              "description": "Los Tres Ojos, Avenida Las Américas, Reparto Los Tres Ojos, Santo Domingo Este, Santo Domingo, Dominican Republic (natural: cave entrance).",
               "notes": {
                 "album": "",
                 "photo": ""
@@ -282200,6 +282204,46 @@
           },
           "photos": [
             {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczNtYkFGRHqul_1MutF7g6cZ8wbOM_BcSZh0acEZyHMxmNZa7grvV2cjpYT7w-tRRtDhYuazgcRPyvJ7abJHErYCwwm6tzPTX4mw3suzC8LdK5zsFxf1=w4160-h3120",
+              "width": 4160,
+              "height": 3120,
+              "takenAt": "2020-02-27T09:29:33",
+              "latitude": 10.6667,
+              "longitude": -61.5189,
+              "fileSize": 1274991,
+              "altitude": 10,
+              "country": "Trinidad and Tobago",
+              "countryCode": "TT",
+              "continent": "North America",
+              "location": {
+                "v2": true,
+                "displayName": "92, Maraval Road, Newtown, Port of Spain, 190130, Trinidad and Tobago",
+                "place": null,
+                "placeType": null,
+                "road": "Maraval Road",
+                "neighbourhood": "Newtown",
+                "city": "Port of Spain",
+                "county": null,
+                "region": null,
+                "postcode": "190130",
+                "country": "Trinidad and Tobago",
+                "countryCode": "TT"
+              },
+              "camera": "motorola moto g(6) play",
+              "lens": null,
+              "settings": {
+                "fNumber": 2,
+                "exposureTime": "1/2031",
+                "iso": 50,
+                "focalLength": 3.5
+              },
+              "description": "Maraval Road, Newtown, Port of Spain, Trinidad and Tobago.",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNGMlr920yEQA1sjnwdAaoOWyId8pWNbPKgvdvd_MR0Zs_Xb4uQFV5Ol7w-OyZBeTHF098Qzbvs5_TEILSQzj0CVxmz-8cLr5GdwekAUzgXK-AbHvnR=w3120-h4160",
               "width": 3120,
               "height": 4160,
@@ -282270,46 +282314,6 @@
               "settings": {
                 "fNumber": 2,
                 "exposureTime": "1/1250",
-                "iso": 50,
-                "focalLength": 3.5
-              },
-              "description": "Maraval Road, Newtown, Port of Spain, Trinidad and Tobago.",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczNtYkFGRHqul_1MutF7g6cZ8wbOM_BcSZh0acEZyHMxmNZa7grvV2cjpYT7w-tRRtDhYuazgcRPyvJ7abJHErYCwwm6tzPTX4mw3suzC8LdK5zsFxf1=w4160-h3120",
-              "width": 4160,
-              "height": 3120,
-              "takenAt": "2020-02-27T09:29:33",
-              "latitude": 10.6667,
-              "longitude": -61.5189,
-              "fileSize": 1274991,
-              "altitude": 10,
-              "country": "Trinidad and Tobago",
-              "countryCode": "TT",
-              "continent": "North America",
-              "location": {
-                "v2": true,
-                "displayName": "92, Maraval Road, Newtown, Port of Spain, 190130, Trinidad and Tobago",
-                "place": null,
-                "placeType": null,
-                "road": "Maraval Road",
-                "neighbourhood": "Newtown",
-                "city": "Port of Spain",
-                "county": null,
-                "region": null,
-                "postcode": "190130",
-                "country": "Trinidad and Tobago",
-                "countryCode": "TT"
-              },
-              "camera": "motorola moto g(6) play",
-              "lens": null,
-              "settings": {
-                "fNumber": 2,
-                "exposureTime": "1/2031",
                 "iso": 50,
                 "focalLength": 3.5
               },
@@ -286499,46 +286503,6 @@
           },
           "photos": [
             {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczOySMPdumrd7uzmu4kz5WS-SOxfcCXGyqT65f36RgD3ewB-uXLShpmifKocjPvikwk3OR2yD8ZARfS0LjStJ01ZfFOLlK0Se_rdQtAwBzTINAItSJeB=w4160-h3120",
-              "width": 4160,
-              "height": 3120,
-              "takenAt": "2019-08-09T21:35:10",
-              "latitude": 24.408553,
-              "longitude": 54.47503,
-              "fileSize": 612710,
-              "altitude": 25,
-              "country": "United Arab Emirates",
-              "countryCode": "AE",
-              "continent": "Asia",
-              "location": {
-                "v2": true,
-                "displayName": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-                "place": "Sheikh Zayed Grand Mosque",
-                "placeType": "amenity: parking",
-                "road": "Wahat Al Karama Street",
-                "neighbourhood": "Grand Mosque",
-                "city": "Abu Dhabi",
-                "county": "Abu Dhabi",
-                "region": "Abu Dhabi Emirate",
-                "postcode": null,
-                "country": "United Arab Emirates",
-                "countryCode": "AE"
-              },
-              "camera": "motorola moto g(6) play",
-              "lens": null,
-              "settings": {
-                "fNumber": 2,
-                "exposureTime": "1/14",
-                "iso": 800,
-                "focalLength": 3.5
-              },
-              "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNJoW9E2FrKcfccgeSvS8AziLjvbHhL6SHxUaqMwtrGg-u0Trc4H1WDAf6byE_x9QKTL5VW4qgPT17_VONLN56JSsXs5UROXXw_UJFl9XJ4MvAUmRJs=w2592-h1944",
               "width": 2592,
               "height": 1944,
@@ -286571,6 +286535,46 @@
                 "exposureTime": "1/17",
                 "iso": 1600,
                 "focalLength": 2.4
+              },
+              "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczOySMPdumrd7uzmu4kz5WS-SOxfcCXGyqT65f36RgD3ewB-uXLShpmifKocjPvikwk3OR2yD8ZARfS0LjStJ01ZfFOLlK0Se_rdQtAwBzTINAItSJeB=w4160-h3120",
+              "width": 4160,
+              "height": 3120,
+              "takenAt": "2019-08-09T21:35:10",
+              "latitude": 24.408553,
+              "longitude": 54.47503,
+              "fileSize": 612710,
+              "altitude": 25,
+              "country": "United Arab Emirates",
+              "countryCode": "AE",
+              "continent": "Asia",
+              "location": {
+                "v2": true,
+                "displayName": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+                "place": "Sheikh Zayed Grand Mosque",
+                "placeType": "amenity: parking",
+                "road": "Wahat Al Karama Street",
+                "neighbourhood": "Grand Mosque",
+                "city": "Abu Dhabi",
+                "county": "Abu Dhabi",
+                "region": "Abu Dhabi Emirate",
+                "postcode": null,
+                "country": "United Arab Emirates",
+                "countryCode": "AE"
+              },
+              "camera": "motorola moto g(6) play",
+              "lens": null,
+              "settings": {
+                "fNumber": 2,
+                "exposureTime": "1/14",
+                "iso": 800,
+                "focalLength": 3.5
               },
               "description": "Sheikh Zayed Grand Mosque, Wahat Al Karama Street, Grand Mosque, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (amenity: parking).",
               "notes": {
@@ -333586,7 +333590,7 @@
         {
           "title": "Photo Album",
           "dates": null,
-          "url": "https://accounts.google.com/v3/signin/identifier?continue=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&followup=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&osid=1&passive=1209600&service=lh2&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1693794733:1798721743722430",
+          "url": "https://accounts.google.com/v3/signin/identifier?continue=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&followup=https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z&osid=1&passive=1209600&service=lh2&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-703781773:1798755504578912",
           "coverImage": null,
           "shortUrl": "https://photos.google.com/album/AF1QipN4D7oB45xATPp64xNxv7vOcSY-v64O9Z1G988Z",
           "notes": "",
@@ -334574,6 +334578,46 @@
           },
           "photos": [
             {
+              "url": "https://lh3.googleusercontent.com/pw/AP1GczPYBXCs6qa6LBhOXPjbi5FAajRdIACYgPJl6O8Ud0Q69GR4cBGXu6qmTGU_T6rpDPaKyWzUf9r5Pa3ls69mOqomCXzkIrLkikSj_EarsEPYxeh5hW0C=w1376-h963",
+              "width": 1376,
+              "height": 963,
+              "takenAt": "1992-08-10T12:00:00",
+              "latitude": -1.286389,
+              "longitude": 36.817223,
+              "fileSize": 101860,
+              "altitude": 10,
+              "country": "Kenya",
+              "countryCode": "KE",
+              "continent": "Africa",
+              "location": {
+                "v2": true,
+                "displayName": "Nairobi Expressway, Kilimani location, Kilimani ward, Kilimani division, Westlands, Nairobi, Nairobi County, 40476, Kenya",
+                "place": "Nairobi Expressway",
+                "placeType": "highway: motorway",
+                "road": "Nairobi Expressway",
+                "neighbourhood": "Kilimani ward",
+                "city": "Nairobi",
+                "county": null,
+                "region": "Nairobi County",
+                "postcode": "40476",
+                "country": "Kenya",
+                "countryCode": "KE"
+              },
+              "camera": null,
+              "lens": null,
+              "settings": {
+                "fNumber": null,
+                "exposureTime": null,
+                "iso": null,
+                "focalLength": null
+              },
+              "description": "Nairobi Expressway, Kilimani ward, Nairobi, Nairobi County, Kenya (highway: motorway).",
+              "notes": {
+                "album": "",
+                "photo": ""
+              }
+            },
+            {
               "url": "https://lh3.googleusercontent.com/pw/AP1GczNyUINYFRQJNamySiOJj-9WdhR_paZm-To8GLsTphUpGymnvGjb-uVFN47HeXDcUIL9Nh2Z0SdupsYgSoPMIz-aEjSnudpCRDw8qKtP1J3dntpMZ26x=w1376-h963",
               "width": 1376,
               "height": 963,
@@ -334901,46 +334945,6 @@
               "latitude": -1.286389,
               "longitude": 36.817223,
               "fileSize": 73721,
-              "altitude": 10,
-              "country": "Kenya",
-              "countryCode": "KE",
-              "continent": "Africa",
-              "location": {
-                "v2": true,
-                "displayName": "Nairobi Expressway, Kilimani location, Kilimani ward, Kilimani division, Westlands, Nairobi, Nairobi County, 40476, Kenya",
-                "place": "Nairobi Expressway",
-                "placeType": "highway: motorway",
-                "road": "Nairobi Expressway",
-                "neighbourhood": "Kilimani ward",
-                "city": "Nairobi",
-                "county": null,
-                "region": "Nairobi County",
-                "postcode": "40476",
-                "country": "Kenya",
-                "countryCode": "KE"
-              },
-              "camera": null,
-              "lens": null,
-              "settings": {
-                "fNumber": null,
-                "exposureTime": null,
-                "iso": null,
-                "focalLength": null
-              },
-              "description": "Nairobi Expressway, Kilimani ward, Nairobi, Nairobi County, Kenya (highway: motorway).",
-              "notes": {
-                "album": "",
-                "photo": ""
-              }
-            },
-            {
-              "url": "https://lh3.googleusercontent.com/pw/AP1GczPYBXCs6qa6LBhOXPjbi5FAajRdIACYgPJl6O8Ud0Q69GR4cBGXu6qmTGU_T6rpDPaKyWzUf9r5Pa3ls69mOqomCXzkIrLkikSj_EarsEPYxeh5hW0C=w1376-h963",
-              "width": 1376,
-              "height": 963,
-              "takenAt": "1992-08-10T12:00:00",
-              "latitude": -1.286389,
-              "longitude": 36.817223,
-              "fileSize": 101860,
               "altitude": 10,
               "country": "Kenya",
               "countryCode": "KE",
